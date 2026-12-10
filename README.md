@@ -25,12 +25,13 @@ Both are built for Google Sheets, macro-free and released under CC BY 4.0, with 
 
 | Book | For | Read |
 |---|---|---|
+| **Ordinary to Branded (2026)**<br>সাধারণ থেকে ব্র্যান্ডেড | SMEs building a name: a brand valued in taka (price premium, repeat rate, CAC), a ten-question brand audit, and when to lend your name to a new business or protect it | [Free short edition, 53 pages](https://jahangirartist.framer.website/sadharon-theke-branded) · [Full edition](https://jahangirartist.framer.website/articles/sadharon-theke-branded-brand-building-book) |
 | **Prompt to Profit (2026)**<br>প্রম্পট থেকে প্রফিট | Teams using AI for business, brand and creative work: the BRIEF framework, the SAFE check and prompts for image, video, data, market analysis and a full-stack business | [Free short edition, 31 pages](https://jahangirartist.framer.website/prompt-to-profit) · [Templates on GitHub](https://github.com/jahangirartist/prompt-to-profit) · [Full edition](https://jahangirartist.framer.website/articles/prompt-theke-profit-ai-prompting-book) |
 | **Idea to Impact (2026)**<br>আইডিয়া থেকে ইমপ্যাক্ট | People who brief, judge and pay for creative work: the brief, the frame and the measure, closed on CAC | [Free short edition, 34 pages](https://jahangirartist.framer.website/idea-to-impact) · [Full edition](https://jahangirartist.framer.website/articles/idea-theke-impact-creative-playbook) |
 | **100% Marketing Formula, 2nd edition (2027–2030)**<br>১০০% সফল ব্যবসার মার্কেটিং ফর্মুলা | Owners whose sales are up but profit is not: the numbers to check before the next campaign | [Free PDF, 64 pages](https://jahangirartist.framer.website/marketing-formula) |
 | **From Trust to Order**<br>আস্থা থেকে অর্ডার | Sales communication for SMEs: why imported sales playbooks backfire, and how trust turns into orders | [Free short edition](https://jahangirartist.framer.website/free-book) · [Full edition](https://jahangirartist.framer.website/articles/western-sales-tactics-bangladesh) |
 
-All four are written in Bangla for Bangladeshi business owners and the people who run their brands: the money, the trust, the creative and the AI work that delivers them.
+All five are written in Bangla for Bangladeshi business owners and the people who run their brands: the money, the trust, the creative, the AI work that delivers them and the name customers pay more for.
 
 ---
 
