@@ -1,6 +1,6 @@
 ![Jahangir Alam: brand work that has to earn its budget](assets/banner.png)
 
-**Brand & Communications Lead** · MBA (Finance) · Dhaka, Bangladesh
+**Brand & Marketing Strategist** · MBA (Finance) · Dhaka, Bangladesh
 
 Brand budgets rarely leak in the strategy deck. They leak at the handoffs: finance to brand, brand to production, production to the market. The work here closes those gaps with positioning and campaign systems, led and produced in-house, then measured in the numbers finance already uses.
 
